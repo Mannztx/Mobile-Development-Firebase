@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "252678822584",
+    "project_id": "livenotes-a0ab7",
+    "storage_bucket": "livenotes-a0ab7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252678822584:android:45803e1abce1a17c64724d",
+        "android_client_info": {
+          "package_name": "com.example.live_notes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtLNQunaoz_wU0pH1-2rWMGpUzKDTw_IY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
